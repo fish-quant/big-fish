@@ -1,3 +1,7 @@
+> [!CAUTION]
+> **⚠️ big-fish is no longer maintained.**
+> **Development has moved to [apiFISH](https://github.com/apiFISH/apiFISH). Please use apiFISH for new projects, bug reports, and feature requests.**
+
 # Big-FISH
 
 [![PyPI version](https://badge.fury.io/py/big-fish.svg)](https://badge.fury.io/py/big-fish)
